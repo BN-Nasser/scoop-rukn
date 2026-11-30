@@ -1,0 +1,25 @@
+{
+    "architecture": {
+        "64bit": {
+            "hash": "48077d591d656a8b386bfdbbb75cd0bd477cdba644d61b54e18957f7125f8f85",
+            "url": "https://github.com/BN-Nasser/Rukn-releases/releases/download/v1.1.13/Rukn.Setup.1.1.13.exe"
+        }
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/BN-Nasser/Rukn-releases/releases/download/v$version/Rukn.Setup.$version.exe"
+            }
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/BN-Nasser/Rukn-releases"
+    },
+    "description": "Rukn (رُكن) — premium Quran app: Quran text and audio, Tafsir, adhkar, prayer times, tasbih, a 35,000+ book Islamic library, and Khatmah tracking. Offline-first.",
+    "homepage": "https://rukn-monasser.vercel.app/",
+    "installer": {
+        "args": "/S"
+    },
+    "license": "GPL-3.0",
+    "version": "1.1.13"
+}
